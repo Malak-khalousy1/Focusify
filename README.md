@@ -1,4 +1,4 @@
-# shoop_app_firebase
+# Focusify_firebase
 
 A new Flutter project.
 
